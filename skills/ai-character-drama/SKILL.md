@@ -161,6 +161,18 @@ Two more references upgrade the whole pipeline (from Higgsfield's open-sourced
 - `references/acting-system.md` — the acting playbook: behavior-not-emotion,
   five pillars, master profiles, eye life, voice lock, ensemble rules, and the
   bad-acting diagnosis table. Consult it for every cut with performance in it.
+- `references/voice-profile-bible.md` — the full voice-lock methodology behind
+  acting-system.md §5's compact formula: the 7-element profile formula
+  (age/gender/nationality-language/pitch/timbre/cadence/delivery-persona),
+  negative locks (the "never" line that stops Korean dialogue drifting into a
+  foreign accent or TTS-narrator tone), the fixed-layer/variable-layer split
+  (profile never carries emotion; emotion goes in the per-scene delivery
+  line), four-axis casting contrast for multi-character scenes, 5 ready-to-copy
+  Korean voice profiles, and a Seedance 2.0 empirical validation (STT
+  transcript matching, volume measurement). Use the compact formula for simple
+  cuts; switch to this file's full formula for Korean dialogue, dialects,
+  tricky ages (child/elderly), or any scene where accent/tone drift keeps
+  happening.
 Originals live in `references/source/` (CINEDANCE V4, ACTING, LIRA, brief).
 
 The high-level arc:
