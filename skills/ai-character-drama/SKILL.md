@@ -173,7 +173,23 @@ Two more references upgrade the whole pipeline (from Higgsfield's open-sourced
   cuts; switch to this file's full formula for Korean dialogue, dialects,
   tricky ages (child/elderly), or any scene where accent/tone drift keeps
   happening.
+- `references/facs-expression-codes.md` — FACS(Facial Action Coding System)
+  Action Unit 코드표: 눈썹/눈꺼풀/입/턱/목 근육 단위로 표정을 지정하는 보조
+  어휘집. acting-system.md §3(눈의 생명)이 다루지 않는 세부 근육 조합(예: 억지
+  웃음 AU12 단독 vs 진심 어린 웃음 AU6+AU12)이 필요할 때 쓴다.
 Originals live in `references/source/` (CINEDANCE V4, ACTING, LIRA, brief).
+
+**외부 심화 가이드(링크만, 본문에 흡수하지 않음)** — 율파파(darkcommis)가
+운영하는 노션 문서로, 각각 책 한 권 분량이라 필요할 때 직접 열어서 참고한다:
+- [AI로 단편영화 만들기 가이드](https://oasis-dentist-28a.notion.site/AI-31f7425e612280ef8a88e5af317588ac) —
+  기획·시나리오·시각화·편집·개봉 전 과정. 색보정, 음성 시트, 공간 레퍼런스
+  시트, 마스터 출력과 딜리버리, 포스터/썸네일/트레일러, 무대사 영화 설계 등
+  이 스킬이 아직 안 다루는 챕터가 많다.
+- [나의 소중한 AI조감독 만들기](https://oasis-dentist-28a.notion.site/38d7425e6122817981d2d02a4c637943) —
+  혼자 작업할 때 역할별 서브에이전트("조감독")를 어떻게 나누고, 어디서 사람이
+  멈춰 결정하고, 서브에이전트끼리 상태를 어떻게 주고받는지에 대한 도구
+  비종속 원칙. 이 스킬의 QA 게이트·캐스팅보드·project.json 패턴과 같은 문제를
+  더 체계적으로 다룬다.
 
 The high-level arc:
 

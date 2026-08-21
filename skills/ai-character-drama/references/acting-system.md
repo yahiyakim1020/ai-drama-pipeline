@@ -69,6 +69,13 @@ Walking style: [이름 붙인 걸음걸이 + 무게·리듬·발 디딤]. Howeve
   의도적 — 동결이 아니라 결정.
 - **눈이 생각을 앞선다**: 시선이 머리 회전보다 한 박자 먼저 타겟에 닿는다.
 
+**눈썹·입·턱까지 정밀하게 잠그고 싶으면** `references/facs-expression-codes.md`의
+FACS(Facial Action Coding System) Action Unit 코드를 쓴다. "슬픈 얼굴" 같은
+감정명 대신 `AU1 inner brow raiser, AU4 brow lowerer, AU15 lip corner
+depressor` 처럼 근육 단위로 지정하면 과장되지 않은 결과가 나온다 — 특히 억지웃음
+(AU12만)과 진심 어린 웃음(AU6+AU12)처럼 비슷한 감정의 미묘한 차이를 구분해야
+할 때 유용하다.
+
 ## 4. 씬 각색 — 프로필은 복붙이 아니라 재작성
 
 1. **화면에 있는 캐릭터만** 연기 문단을 쓴다.
